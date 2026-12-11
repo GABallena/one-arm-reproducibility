@@ -1,0 +1,39 @@
+sample_id	year	domain	treatment	is_control	is_optimization	site_type
+P4-02	Y1	WW	untreated	0	0	Hospital wastewater
+P4-03	Y1	WW	treated	0	0	Hospital wastewater
+P4-04	Y1	WW	untreated	0	0	Hospital wastewater
+P4-05	Y1	WW	treated	0	0	Hospital wastewater
+P4-06	Y1	WW	untreated	0	0	Hospital wastewater
+P4-07	Y1	WW	untreated	0	0	Hospital wastewater
+P4-08	Y1	WW	treated	0	0	Centralised wastewater
+P4-09	Y1	WW	untreated	0	0	Centralised wastewater
+P4-10	Y1	WW	treated	0	0	Centralised wastewater
+P4-12	Y1	WW	untreated	0	0	Centralised wastewater
+P4-14	Y1	WW	treated	0	0	Centralised wastewater
+P4-15	Y1	WW	untreated	0	0	Centralised wastewater
+P4-16	Y1	SW	NA	0	0	Freshwater
+P4-17	Y1	SW	NA	0	0	Freshwater
+P4-18	Y1	SW	NA	0	0	Freshwater
+P4-19	Y1	SW	NA	0	0	Freshwater
+P4-20	Y1	SW	NA	0	0	Marine
+P4-21	Y1	SW	NA	0	0	Marine
+P4-22	Y1	SW	NA	0	0	Marine
+P4-23	Y1	SW	NA	0	0	Marine
+P4-201	Y2	WW	untreated	0	0	Hospital wastewater
+P4-202	Y2	SW	NA	0	0	Freshwater
+P4-203	Y2	SW	NA	0	0	Freshwater
+P4-34	Y2	SW	NA	0	0	Freshwater
+P4-35	Y2	WW	untreated	0	0	Hospital wastewater
+P4-36	Y2	WW	untreated	0	0	Hospital wastewater
+P4-37	Y2	WW	treated	0	0	Hospital wastewater
+P4-38	Y2	SW	NA	0	0	Marine
+P4-39	Y2	SW	NA	0	0	Marine
+P4-40	Y2	SW	NA	0	0	Marine
+P4-41	Y2	SW	NA	0	0	Marine
+P4-42	Y2	WW	untreated	0	0	Centralised wastewater
+P4-43	Y2	WW	treated	0	0	Centralised wastewater
+P4-44	Y2	SW	NA	0	0	Freshwater
+P4-45	Y2	WW	untreated	0	0	Hospital wastewater
+P4-46	Y2	WW	treated	0	0	Hospital wastewater
+P4-47	Y2	WW	untreated	0	0	Hospital wastewater
+P4-48	Y2	WW	treated	0	0	Hospital wastewater

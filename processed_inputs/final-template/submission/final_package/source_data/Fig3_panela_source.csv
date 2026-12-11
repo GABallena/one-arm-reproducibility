@@ -1,0 +1,19 @@
+"level","domain","level_order","metric","value"
+"Phylum","Taxonomy",1,"Silhouette width",0.281835460722106
+"Phylum","Taxonomy",1,"PC1 variance (%)",50.2768278518711
+"Class","Taxonomy",2,"Silhouette width",0.216084298699498
+"Class","Taxonomy",2,"PC1 variance (%)",25.8541408389356
+"Order","Taxonomy",3,"Silhouette width",0.223040569573218
+"Order","Taxonomy",3,"PC1 variance (%)",27.350951715505
+"Family","Taxonomy",4,"Silhouette width",0.202101248914071
+"Family","Taxonomy",4,"PC1 variance (%)",25.9475108982858
+"Genus","Taxonomy",5,"Silhouette width",0.18630348691721
+"Genus","Taxonomy",5,"PC1 variance (%)",24.1752821903408
+"Species","Taxonomy",6,"Silhouette width",0.251548552307705
+"Species","Taxonomy",6,"PC1 variance (%)",42.104693981594
+"Type","ARG",1,"Silhouette width",0.546
+"Type","ARG",1,"PC1 variance (%)",63.3
+"Subtype","ARG",3.5,"Silhouette width",0.356
+"Subtype","ARG",3.5,"PC1 variance (%)",41.7
+"Gene","ARG",6,"Silhouette width",0.324
+"Gene","ARG",6,"PC1 variance (%)",37.7

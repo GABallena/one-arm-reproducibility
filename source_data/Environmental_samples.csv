@@ -1,0 +1,39 @@
+"sample_id","campaign","site_type","cluster","wastewater_treatment","prefilter_um","collection_membrane_um"
+"P4-02","Y1","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-03","Y1","Hospital wastewater","Main","treated",NA,0.22
+"P4-04","Y1","Hospital wastewater","Low-burden","untreated",0.45,0.22
+"P4-05","Y1","Hospital wastewater","Main","treated",NA,0.22
+"P4-06","Y1","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-07","Y1","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-08","Y1","Centralised wastewater","Low-burden","treated",NA,0.22
+"P4-09","Y1","Centralised wastewater","Low-burden","untreated",0.45,0.22
+"P4-10","Y1","Centralised wastewater","Low-burden","treated",NA,0.22
+"P4-12","Y1","Centralised wastewater","Main","untreated",0.45,0.22
+"P4-14","Y1","Centralised wastewater","Main","treated",NA,0.22
+"P4-15","Y1","Centralised wastewater","Main","untreated",0.45,0.22
+"P4-16","Y1","Freshwater","Low-burden",NA,NA,0.22
+"P4-17","Y1","Freshwater","Main",NA,NA,0.22
+"P4-18","Y1","Freshwater","Main",NA,NA,0.22
+"P4-19","Y1","Freshwater","Main",NA,NA,0.22
+"P4-20","Y1","Marine","Low-burden",NA,NA,0.22
+"P4-201","P4","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-202","P4","Freshwater","Main",NA,NA,0.22
+"P4-203","P4","Freshwater","Main",NA,NA,0.22
+"P4-21","Y1","Marine","Low-burden",NA,NA,0.22
+"P4-22","Y1","Marine","Low-burden",NA,NA,0.22
+"P4-23","Y1","Marine","Low-burden",NA,NA,0.22
+"P4-34","P4","Freshwater","Main",NA,NA,0.22
+"P4-35","P4","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-36","P4","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-37","P4","Hospital wastewater","Main","treated",NA,0.22
+"P4-38","P4","Marine","Low-burden",NA,NA,0.22
+"P4-39","P4","Marine","Low-burden",NA,NA,0.22
+"P4-40","P4","Marine","Low-burden",NA,NA,0.22
+"P4-41","P4","Marine","Low-burden",NA,NA,0.22
+"P4-42","P4","Centralised wastewater","Main","untreated",0.45,0.22
+"P4-43","P4","Centralised wastewater","Low-burden","treated",NA,0.22
+"P4-44","P4","Freshwater","Main",NA,NA,0.22
+"P4-45","P4","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-46","P4","Hospital wastewater","Main","treated",NA,0.22
+"P4-47","P4","Hospital wastewater","Main","untreated",0.45,0.22
+"P4-48","P4","Hospital wastewater","Main","treated",NA,0.22

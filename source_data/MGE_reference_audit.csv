@@ -1,0 +1,14 @@
+metric,value
+reference_fasta_entries,2714
+annotation_ids,2706
+fasta_annotation_intersection,2706
+minimum_fasta_bp,102
+maximum_fasta_bp,3497
+archived_matrix_columns,2132
+archived_ids_in_fasta,2132
+archived_ids_in_annotations,2132
+environmental_detected_columns,2131
+public_entries_outside_archive,582
+reference_commit,718f4570cbd891dcf6cec5e349b633a39a28a010
+fasta_archive_git_blob,cce584bd79ec8aba7dab943b29911ed961680a86
+annotation_file_git_blob,fdd5f9fc38074e50004b4c5de8ecb726ff563173

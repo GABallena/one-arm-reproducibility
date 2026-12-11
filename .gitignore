@@ -1,0 +1,14 @@
+# Generated analysis and figure outputs
+/figures_main/*-reviewer2.pdf
+/figure_components/*.pdf
+/supplementary_extended/figures_extended_data/*-reviewer2.pdf
+/supplementary_extended/supplementary_information/*-reviewer2.pdf
+/source_data/*.csv
+!/source_data/Environmental_samples.csv
+!/source_data/Fig1_panela_source.csv
+!/source_data/MGE_reference_audit.csv
+!/source_data/SRA_run_reconciliation.csv
+/read_depth_*.csv
+Rplots.pdf
+.Rhistory
+__pycache__/
